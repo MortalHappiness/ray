@@ -3530,7 +3530,7 @@
         cluster_compute: object_store_gce.yaml
 
 - name: callback_throughput
-  python: "3.11"
+  python: "3.10"
   group: core-scalability-test
   working_dir: benchmarks
 
